@@ -1,0 +1,1 @@
+Cursor es un fork de Visual Studio Code, lo que significa que se comporta casi igual que VS Code en cuanto a interfaz, soporte de múltiples lenguajes y extensiones. Puedes importar tus extensiones, temas y atajos de VS Code con un clic, haciendo la transición muy sencilla. Si has usado VS Code, te sentirás como en casa. 
